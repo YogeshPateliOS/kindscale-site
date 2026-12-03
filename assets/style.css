@@ -1,0 +1,45 @@
+@font-face{font-family:Bricolage;src:url(BricolageGrotesque-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Bricolage;src:url(BricolageGrotesque-Bold.ttf);font-weight:700;font-display:swap}
+:root{--bg:#FBF8F3;--card:#fff;--ink:#1D2621;--ink2:#4D5751;--line:rgba(29,38,33,.08);--leaf:#2C7A4B;--onleaf:#fff;--leafsoft:#E8F3DC;--leaftext:#1F5C38;--butter:#FFD25E;--kind:#FFE7A3;--kindtext:#4F3F18;--lake:#3F6F96;--lakesoft:#DCE8F3;--note:#FFF4DA}
+@media (prefers-color-scheme:dark){:root{--bg:#121412;--card:#2A2D29;--ink:#EDE7DC;--ink2:#A8A397;--line:rgba(255,240,220,.11);--leaf:#8FD3A3;--onleaf:#10160F;--leafsoft:#24342A;--leaftext:#BFE3A8;--kind:#5B4519;--kindtext:#F1DDA8;--lakesoft:#263442;--note:#3A3020}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+a{color:var(--leaf);text-underline-offset:3px}
+h1,h2,h3,.brand{font-family:Bricolage,-apple-system,sans-serif;letter-spacing:-.02em;line-height:1.15}
+h1{font-size:clamp(34px,6vw,52px);margin:0 0 14px}h2{font-size:26px;margin:0 0 10px}h3{font-size:19px;margin:0 0 6px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}.narrow{max-width:720px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand img{width:34px;height:34px;border-radius:9px}
+nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:15px}nav a:hover,nav a[aria-current]{color:var(--leaf)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+@media (max-width:620px){header .wrap{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav{width:100%;gap:14px}}
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.hero p.lead{font-size:20px;color:var(--ink2);margin:0 0 24px}
+.hero .icon{width:100%;max-width:260px;justify-self:center;border-radius:22%;box-shadow:0 20px 50px rgba(44,122,75,.25)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.hero .icon{max-width:160px;grid-row:1}}
+.btn{display:inline-block;background:var(--leaf);color:var(--onleaf);padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn.soft{background:var(--leafsoft);color:var(--leaftext)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chip{background:var(--leafsoft);color:var(--leaftext);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border-radius:22px;padding:22px;border:1px solid var(--line)}
+.card p{margin:0;color:var(--ink2)}.card p+p{margin-top:10px}
+.card .emoji{font-size:28px;display:block;margin-bottom:8px}
+.kind{background:var(--kind);border:0}.kind p,.kind h2,.kind h3{color:var(--kindtext)}
+.note{background:var(--note);border:0}
+section.block{padding:36px 0}
+.sub{color:var(--ink2);font-size:19px;margin:0 0 28px}
+.page{padding:44px 0 24px}
+.stack>*+*{margin-top:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px}
+details+details{margin-top:10px}summary{cursor:pointer;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--leaf);font-size:22px;line-height:1}details[open] summary::after{content:"–"}
+details p{color:var(--ink2);margin:10px 0 0}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.price .card strong{font-family:Bricolage,sans-serif;font-size:28px;display:block}
+ul.clean{padding-left:20px;margin:8px 0 0;color:var(--ink2)}ul.clean li+li{margin-top:6px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 48px;color:var(--ink2);font-size:15px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer nav{margin-left:auto}
+.mailbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.mailbtns a{text-decoration:none;color:inherit}.mailbtns .card:hover{border-color:var(--leaf)}
